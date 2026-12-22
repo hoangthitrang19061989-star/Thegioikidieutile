@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    background-color: #f4f7fc;
+    color: #172554;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f4f7fc;
+    background-image:
+      radial-gradient(at 8% 0%, rgba(59, 130, 246, 0.08) 0px, transparent 42%),
+      radial-gradient(at 92% 4%, rgba(124, 58, 237, 0.08) 0px, transparent 42%),
+      radial-gradient(at 50% 100%, rgba(245, 158, 11, 0.06) 0px, transparent 45%);
+    overflow-x: hidden;
+  }
+}
+
+.math-serif {
+  font-family: "KaTeX_Math", "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* MathType-style KaTeX refinements for crisp textbook formulas */
+.katex {
+  font-size: 1.08em;
+  color: inherit;
+  line-height: 1.15;
+}
+.katex-display {
+  margin: 0.25em 0;
+}
+.katex .mfrac .frac-line {
+  border-bottom-width: 0.065em;
+}
+
+/* Tactile soft 3D depth suited for playful educational cards and buttons */
+.card-3d {
+  box-shadow:
+    0 2px 0 rgba(15, 23, 42, 0.04),
+    0 10px 28px -12px rgba(30, 58, 138, 0.14);
+}
+
+.card-3d-blue {
+  box-shadow:
+    0 5px 0 #1d4ed8,
+    0 16px 32px -12px rgba(37, 99, 235, 0.35);
+}
+
+.card-3d-purple {
+  box-shadow:
+    0 5px 0 #6d28d9,
+    0 16px 32px -12px rgba(124, 58, 237, 0.35);
+}
+
+.btn-tactile-blue {
+  box-shadow: 0 4px 0 #1e40af;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+.btn-tactile-blue:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 #1e40af;
+}
+.btn-tactile-blue:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #1e40af;
+}
+
+.btn-tactile-purple {
+  box-shadow: 0 4px 0 #5b21b6;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+.btn-tactile-purple:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 #5b21b6;
+}
+.btn-tactile-purple:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #5b21b6;
+}
+
+.btn-tactile-orange {
+  box-shadow: 0 4px 0 #c2410c;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+.btn-tactile-orange:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 #c2410c;
+}
+.btn-tactile-orange:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #c2410c;
+}
+
+/* Smooth cartoon animations */
+@keyframes wheelSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes carBounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2.2px); }
+}
+
+@keyframes carCruise {
+  from { transform: translate3d(-26%, 0, 0); }
+  to { transform: translate3d(104%, 0, 0); }
+}
+
+@keyframes cloudDrift {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(18px); }
+  100% { transform: translateX(0px); }
+}
+
+@keyframes softFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes waveArm {
+  0%, 100% { transform: rotate(-14deg); }
+  50% { transform: rotate(22deg); }
+}
+
+@keyframes trowelSwing {
+  0%, 100% { transform: rotate(-10deg) translateY(0px); }
+  50% { transform: rotate(24deg) translateY(-4px); }
+}
+
+@keyframes puffFade {
+  0% { transform: translate(0px, 0px) scale(0.6); opacity: 0.72; }
+  100% { transform: translate(-34px, -16px) scale(1.65); opacity: 0; }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.75); opacity: 0; }
+  70% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes arrowRise {
+  0%, 100% { transform: translateY(4px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes arrowFall {
+  0%, 100% { transform: translateY(-4px); }
+  50% { transform: translateY(5px); }
+}
+
+@keyframes confettiDrop {
+  0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateY(280px) rotate(520deg); opacity: 0; }
+}
+
+@keyframes eyeBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.12); }
+}
+
+@keyframes roadScroll {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 96; }
+}
+
+.anim-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheelSpin 0.55s linear infinite;
+}
+
+.anim-car-bounce {
+  will-change: transform;
+  animation: carBounce 0.42s ease-in-out infinite;
+}
+
+.anim-car-cruise {
+  will-change: transform;
+  animation: carCruise 6.8s linear infinite;
+}
+
+.anim-cloud {
+  animation: cloudDrift 9s ease-in-out infinite;
+}
+
+.anim-float {
+  animation: softFloat 3.2s ease-in-out infinite;
+}
+
+.anim-wave {
+  transform-box: fill-box;
+  transform-origin: 20% 80%;
+  animation: waveArm 1.1s ease-in-out infinite;
+}
+
+.anim-trowel {
+  transform-box: fill-box;
+  transform-origin: 15% 75%;
+  animation: trowelSwing 0.65s ease-in-out infinite;
+}
+
+.anim-puff {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: puffFade 0.9s ease-out infinite;
+}
+
+.anim-pop {
+  animation: popIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.anim-arrow-up {
+  animation: arrowRise 1.3s ease-in-out infinite;
+}
+
+.anim-arrow-down {
+  animation: arrowFall 1.3s ease-in-out infinite;
+}
+
+.anim-confetti {
+  animation: confettiDrop 1.9s ease-in forwards;
+}
+
+.anim-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eyeBlink 4.2s ease-in-out infinite;
+}
+
+.anim-road-dash {
+  animation: roadScroll 0.48s linear infinite;
+}
+
+.paused-anim * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-wheel,
+  .anim-car-bounce,
+  .anim-cloud,
+  .anim-float,
+  .anim-wave,
+  .anim-trowel,
+  .anim-puff,
+  .anim-arrow-up,
+  .anim-arrow-down,
+  .anim-blink,
+  .anim-road-dash {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek audio slider */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].studio-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.38);
+}
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  margin-top: -5px;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.25);
+}
+input[type="range"].studio-slider.purple-thumb::-webkit-slider-thumb {
+  border-color: #7c3aed;
+}

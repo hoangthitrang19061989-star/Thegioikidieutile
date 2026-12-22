@@ -1,0 +1,6 @@
+{
+  "name": "Thế Giới Kỳ Diệu Của Tỉ Lệ Thuận Và Tỉ Lệ Nghịch",
+  "description": "Ứng dụng học tập Toán 7 (Kết nối tri thức với cuộc sống) với hai video hoạt hình giáo dục có thuyết minh tiếng Việt đồng bộ, phòng thí nghiệm so sánh và bài tập 3 cấp độ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
